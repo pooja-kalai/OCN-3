@@ -38,7 +38,8 @@ The system is *instrumented* with:
 ---
 
 ## Table:
-<img width="1123" height="802" alt="image" src="https://github.com/user-attachments/assets/0399ae3f-c3c1-4736-930f-1ab709254e3c" />
+<img width="1599" height="1058" alt="WhatsApp Image 2026-12-08 at 12 05 08 AM" src="https://github.com/user-attachments/assets/6655b17b-ee5a-4053-9098-2a3b9f94baba" />
+
 
 ## observation:
 <img width="1917" height="1027" alt="image" src="https://github.com/user-attachments/assets/de3051d0-ce92-42a3-91ce-2a66c343c424" />
@@ -47,6 +48,5 @@ The system is *instrumented* with:
 ## Result
 
 Thus Optiperformer software was installed and Link performance is evaluated.
----
 
 
